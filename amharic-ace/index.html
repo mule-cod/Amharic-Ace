@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Amharic Ace</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class', // Kept for potential future use, but app is dark-by-default
+        theme: {
+          extend: {}
+        }
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@400;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+      body {
+        font-family: 'Poppins', sans-serif;
+        background-color: #0a0a0a; /* Dark background for the whole app */
+      }
+      .font-amharic {
+        font-family: 'Noto Sans Ethiopic', sans-serif;
+      }
+      @keyframes light-sweep {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+      }
+      .animate-light-sweep {
+        background: linear-gradient(270deg, rgba(139, 92, 246, 0.1), rgba(34, 197, 94, 0.1), rgba(236, 72, 153, 0.1), rgba(34, 197, 94, 0.1), rgba(139, 92, 246, 0.1));
+        background-size: 400% 400%;
+        animation: light-sweep 20s ease-in-out infinite;
+      }
+      @keyframes glow-pulse {
+        0%, 100% {
+          box-shadow: 0 0 8px rgba(22, 163, 74, 0.5), 0 0 20px rgba(22, 163, 74, 0.4);
+        }
+        50% {
+          box-shadow: 0 0 16px rgba(22, 163, 74, 0.7), 0 0 40px rgba(22, 163, 74, 0.5);
+        }
+      }
+      .animate-glow-pulse {
+        animation: glow-pulse 4s ease-in-out infinite;
+      }
+      .neon-text {
+        text-shadow: 0 0 4px rgba(34, 197, 94, 0.4), 0 0 8px rgba(34, 197, 94, 0.3);
+      }
+      .neon-text-hover:hover {
+        text-shadow: 0 0 5px rgba(34, 197, 94, 0.6), 0 0 10px rgba(34, 197, 94, 0.4);
+      }
+       .neon-border {
+        border: 1px solid rgba(34, 197, 94, 0.4);
+        box-shadow: 0 0 5px rgba(34, 197, 94, 0.3), inset 0 0 5px rgba(34, 197, 94, 0.2);
+      }
+      .neon-glow-button {
+        box-shadow: 0 0 8px rgba(34, 197, 94, 0.6), 0 0 20px rgba(34, 197, 94, 0.4);
+      }
+
+      @keyframes wave-hand {
+        0% { transform: rotate( 0.0deg) }
+        10% { transform: rotate(14.0deg) }
+        20% { transform: rotate(-8.0deg) }
+        30% { transform: rotate(14.0deg) }
+        40% { transform: rotate(-4.0deg) }
+        50% { transform: rotate(10.0deg) }
+        60% { transform: rotate( 0.0deg) }
+        100% { transform: rotate( 0.0deg) }
+      }
+      .animate-wave-hand {
+        animation: wave-hand 2.5s linear infinite;
+        transform-origin: 70% 70%;
+      }
+      @keyframes wag-finger {
+        0%, 50%, 100% { transform: rotate(0deg); }
+        25% { transform: rotate(10deg); }
+        75% { transform: rotate(-10deg); }
+      }
+      .animate-wag-finger {
+        animation: wag-finger 1s ease-in-out infinite;
+        transform-origin: bottom center;
+      }
+
+      /* New Login Page Styles */
+      @keyframes background-pan {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+      }
+      .animate-background-pan {
+        background: linear-gradient(135deg, #0d1117 0%, #1a1f2e 50%, #2a223a 100%);
+        background-size: 200% 200%;
+        animation: background-pan 15s ease-in-out infinite;
+      }
+      @keyframes border-glow-pulse {
+        0%   { border-color: #61dafb; box-shadow: 0 0 10px #61dafb, 0 0 20px #61dafb; }
+        33%  { border-color: #ff00ff; box-shadow: 0 0 10px #ff00ff, 0 0 20px #ff00ff; }
+        66%  { border-color: #9370db; box-shadow: 0 0 10px #9370db, 0 0 20px #9370db; }
+        100% { border-color: #61dafb; box-shadow: 0 0 10px #61dafb, 0 0 20px #61dafb; }
+      }
+      .animate-border-glow {
+        animation: border-glow-pulse 6s linear infinite;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.27.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="dark">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

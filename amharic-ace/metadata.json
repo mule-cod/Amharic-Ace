@@ -1,0 +1,7 @@
+{
+  "name": "Amharic Ace",
+  "description": "An interactive web application designed to help users learn the Amharic language, featuring an alphabet explorer, vocabulary builder, phrasebook, and an interactive quiz, all powered by Gemini for audio pronunciation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
